@@ -1,3 +1,5 @@
+// locals.tf
+
 locals {
   org     = "tf-core"
   project = "lab01"
